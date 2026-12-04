@@ -20,7 +20,7 @@ Sonora Institute of Technology\
 University of British Columbia\
 Collaborative Digital Heritage Studio\
 Vancouver, Canada\
-2026
+2025 - 2026
 
 - Developed interactive web mapping experiences (ArcGIS Experience Builder, StoryMaps) for Indigenous cultural preservation and storytelling.
 
